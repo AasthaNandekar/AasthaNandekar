@@ -56,6 +56,7 @@ Building strong foundations in Data Structures, JAVA, and Modern Web Development
 <p align="center">
   <img height="170"
        src="https://github-readme-stats.shion.dev/api?username=aasthanandekar&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&cache_seconds=1800&t=3" />
+  <br>
   <img height="170"
        src="https://streak-stats.demolab.com/?user=aasthanandekar&theme=tokyonight&hide_border=true&cache_seconds=1800&t=3" />
 </p>

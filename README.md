@@ -63,12 +63,12 @@ Building strong foundations in Data Structures, JAVA, and Modern Web Development
        src="https://github-readme-stats.shion.dev/api?username=aasthanandekar&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true" />
   <br>
   <img height="170"
-       src="https://streak-stats.demolab.com/?user=aasthanandekar&theme=tokyonight&hide_border=true&cache_seconds=600&t=3" />
+       src="https://streak-stats.demolab.com/?user=aasthanandekar&theme=tokyonight&hide_border=true&cache_seconds=800&t=3" />
 </p>
 
 <p align="center">
   <img height="170"
-       src="https://github-readme-stats.shion.dev/api/top-langs/?username=aasthanandekar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&cache_seconds=600&t=3" />
+       src="https://github-readme-stats.shion.dev/api/top-langs/?username=aasthanandekar&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact&cache_seconds=800&t=3" />
 </p>
 
 ## 🎯 Current Focus
